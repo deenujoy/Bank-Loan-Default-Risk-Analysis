@@ -58,7 +58,7 @@ Default rate is the share of completed loans (Fully Paid or Charged Off) that we
 3. **Small business loans are the riskiest purpose** (26.7%), while wedding, major purchase and car loans are the safest (about 10%).
 4. **Lower income, larger loans and higher DTI mean higher default.** Borrowers earning under $30K default at 18.0% versus 10.8% above $100K.
 5. **Interest rate is the numeric variable most linked to default** (correlation about 0.21), so lenders were already charging more for riskier loans.
-6. **Risk varies by state and by year.** Among states with 300+ completed loans, Nevada (22.6%) is the highest and Texas (11.6%) the lowest. Default fell from 18.0% for 2007 loans to 12.4% for 2009 and rose to 15.7% for 2011.
+6. **Risk varies by state and by year.** Among states with 300+ completed loans, Nevada (22.5%) is the highest and Texas (11.6%) the lowest. Default fell from 18.0% for 2007 loans to 12.4% for 2009 and rose to 15.7% for 2011.
 7. **Verified income did not mean lower default** (16.7% verified vs 12.6% not verified), probably because riskier or larger applications are verified more often.
 8. **Riskier grades still earned more on average** before funding and servicing costs, because high interest compensated for defaults.
 
