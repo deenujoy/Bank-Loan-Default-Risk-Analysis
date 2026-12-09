@@ -1,6 +1,6 @@
 # Bank Loan Default Risk Analysis (Python)
 
-An end-to-end exploratory data analysis (EDA) of consumer loan data, built in Python and Jupyter Notebook. The project cleans a raw lending dataset and investigates which borrower and loan characteristics are linked to **loan default**, using `groupby`, pivot tables, correlation analysis, statistical tests and 15 visualizations, each with a written interpretation.
+An end-to-end exploratory data analysis (EDA) of consumer loan data, built in Python and Jupyter Notebook. The project cleans a raw lending dataset and investigates which borrower and loan characteristics are linked to **loan default**, using `groupby`, pivot tables, correlation analysis, statistical tests and 10 visualizations, each with a written interpretation.
 
 > Final project for the AI-Driven Data Analytics Program.
 
@@ -45,7 +45,8 @@ The raw file is included unchanged. Please check the original Kaggle page for th
    - Flagged income outliers with the IQR rule and capped income at the 99th percentile for charts
 3. **Exploratory data analysis:** univariate, bivariate and multivariate analysis
 4. **Pivot tables:** five pivot tables (tables only) comparing default rate, interest rate, loan counts and net return across two variables at once
-5. **Visualizations:** 15 charts (histograms, bar charts, pie chart, box plots, line charts, scatter plot and heatmaps) in one teal and orange colour theme, each followed by a written interpretation
+5.**6. Visualization**
+More than 10 visuals were created with Matplotlib and Seaborn, each with a title, labelled axes and a colour scheme chosen for readability, with a short interpretation under each chart.
 6. **Statistical testing:** chi-square tests for the link between default and categorical variables
 7. **Insights, conclusion and recommendations**
 
